@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run lexer on myscript",
+      "type": "cppdbg",
+      "request": "launch",
+
+      /* derlediğiniz program  */
+      "program": "${workspaceFolder}/la.exe",
+
+      /* komut satırı argümanı (uzantısız dosya adı) */
+      "args": ["myscript"],
+
+      /* çalışma dizini: proje kökü */
+      "cwd": "${workspaceFolder}",
+
+      /* ► MinGW-64 GDB ◄ */
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:/msys64/mingw64/bin/gdb.exe",
+
+      /* tek VS Code terminal penceresinde çalışsın */
+      "externalConsole": false
+    }
+  ]
+}
